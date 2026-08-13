@@ -1,6 +1,6 @@
 {
   "name": "jshintify",
-  "version": "0.1.0",
+  "version": "0.1.0-lineaje-01",
   "description": "Stream module for linting JavaScript programs",
   "main": "index.js",
   "scripts": {
@@ -10,7 +10,16 @@
     "through": "*",
     "jshint": "*"
   },
-  "repository": "git://github.com/goatslacker/jshintify.git",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lineaje-labs-gos/goatslacker-jshintify"
+  },
   "author": "Josh Perez <josh@goatslacker.com>",
-  "license": "MIT"
+  "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ]
 }
